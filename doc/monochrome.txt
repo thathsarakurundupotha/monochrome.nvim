@@ -1,0 +1,92 @@
+*monochrome.txt*  Monochrome.nvim
+
+MONOCHROME.NVIM                                      *monochrome*
+
+A minimal monochrome colorscheme for Neovim.
+
+CONTENTS                                                  *monochrome-contents*
+
+  1. Setup ........................ |monochrome-setup|
+  2. Configuration ................ |monochrome-config|
+  3. Variants ..................... |monochrome-variants|
+  4. Style presets ................ |monochrome-styles|
+  5. Integrations ................. |monochrome-integrations|
+  6. Diagnostics .................. |monochrome-diagnostics|
+
+1. SETUP                                                  *monochrome-setup*
+
+    :colorscheme monochrome
+
+Or configure the theme using Lua:
+
+    require('monochrome').setup({
+      variant = 'dark',
+      contrast = 'normal',
+      style_preset = 'default',
+    })
+
+2. CONFIGURATION                                         *monochrome-config*
+
+    contrast
+        Controls the contrast level of the selected palette.
+
+    custom_highlights
+        Adds custom highlight groups or overrides existing ones.
+
+    integrations
+        Controls automatic and manual plugin integrations.
+
+    style_preset
+        Selects the syntax highlighting style preset.
+
+    styles
+        Overrides individual syntax highlighting styles.
+
+    transparent_background
+        Enables a transparent editor background.
+
+    variant
+        Selects the palette variant: dark, light, or transparent.
+
+3. VARIANTS                                              *monochrome-variants*
+
+    dark         Dark monochrome palette.
+    light        Light monochrome palette.
+    transparent  Dark palette with transparent background.
+
+4. STYLE PRESETS                                          *monochrome-styles*
+
+    default
+        Balanced syntax emphasis with selected bold and italic groups.
+
+    expressive
+        More prominent syntax emphasis using bold and italic styles.
+
+    minimal
+        Reduced syntax emphasis for a restrained appearance.
+
+5. INTEGRATIONS                                      *monochrome-integrations*
+
+    blink
+    flash
+    gitsigns
+    lazy
+    mason
+    noice
+    notify
+    snacks
+    telescope
+    trouble
+    which_key
+
+6. DIAGNOSTICS                                        *monochrome-diagnostics*
+
+Run the highlight diagnostics:
+
+    :MonochromeHealth
+
+Or:
+
+    require('monochrome').check()
+
+ vim:tw=78:ts=8:noet:ft=help:norl:
