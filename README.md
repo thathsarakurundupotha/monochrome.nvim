@@ -107,7 +107,7 @@ The theme is built around a neutral grayscale palette.
 Clone the repository into your Neovim package directory:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/monochrome.nvim \
+git clone https://github.com/thathsarakurundupotha/monochrome.nvim \
   ~/.local/share/nvim/site/pack/plugins/start/monochrome.nvim
 ```
 
