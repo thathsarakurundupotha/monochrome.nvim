@@ -29,7 +29,28 @@ Monochrome.nvim aims to provide a consistent visual experience across Neovim's b
 ## Preview
 
 <p align="center">
+  <sub>Default</sub>
+</p>
+
+<p align="center">
   <img src="screenshots/monochrome.png" alt="Monochrome.nvim dark theme preview" width="900">
+</p>
+
+<p align="center">
+  <sub>Monochrome Light</sub>
+</p>
+
+
+<p align="center">
+  <img src="screenshots/monochrome-light.png" alt="Monochrome.nvim dark theme preview" width="900">
+</p>
+
+<p align="center">
+  <sub>Monochrome Transparent</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/monochrome-transparent.png" alt="Monochrome.nvim dark theme preview" width="900">
 </p>
 
 ## Features
