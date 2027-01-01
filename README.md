@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Neovim-0.9%2B-18181b?style=flat-square&logo=neovim&logoColor=white" alt="Neovim">
-  <img src="https://img.shields.io/badge/Palette-Monochrome-29292d?style=flat-square" alt="Monochrome palette">
-  <img src="https://img.shields.io/badge/License-GPL--3.0-3f3f42?style=flat-square" alt="GPL-3.0">
+  <img src="https://img.shields.io/badge/Neovim-0.9%2B-18181b?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim">
+  <img src="https://img.shields.io/badge/Palette-Monochrome-29292d?style=for-the-badge" alt="Monochrome palette">
+  <img src="https://img.shields.io/badge/License-MIT-3f3f42?style=for-the-badge" alt="MIT">
 </p>
 
 ---
@@ -359,7 +359,7 @@ If you would like to add an integration or improve an existing one:
 4. Maintain consistency across plugin interfaces.
 5. Include appropriate tests where possible.
 
-License
+## License
 
 Monochrome.nvim is licensed under the [MIT License](LICENSE).
 
