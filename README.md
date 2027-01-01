@@ -359,11 +359,11 @@ If you would like to add an integration or improve an existing one:
 4. Maintain consistency across plugin interfaces.
 5. Include appropriate tests where possible.
 
-## License
+License
 
-Monochrome.nvim is licensed under the **GNU General Public License v3.0**.
+Monochrome.nvim is licensed under the [MIT License](LICENSE).
 
-See [LICENSE](LICENSE) for the full license text.
+You are free to use, modify, distribute, and adapt this project, subject to the conditions of the MIT License.
 
 ---
 
